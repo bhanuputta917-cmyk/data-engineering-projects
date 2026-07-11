@@ -7,7 +7,9 @@
 
 CREATE SCHEMA IF NOT EXISTS pan_validation;
 
-
+CREATE SEQUENCE IF NOT EXISTS pan_validation.batch_id_seq
+START WITH 1001
+INCREMENT BY 1;
 
 CREATE TABLE IF NOT EXISTS pan_validation.bronze_customer
 (
